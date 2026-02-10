@@ -481,7 +481,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "ebsp-1.kicad_pro",
+    "filename": "6gend-mb.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -671,7 +671,7 @@
   ],
   "text_variables": {
     "ProjectEngineer": "Dramco",
-    "ProjectName": "ebsp-1",
+    "ProjectName": "6gend-mb",
     "ProjectTitle": "Main board template"
   }
 }

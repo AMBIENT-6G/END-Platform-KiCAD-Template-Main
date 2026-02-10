@@ -292,7 +292,7 @@
 		)
 	)
 	(property "ProjectEngineer" "Dramco")
-	(property "ProjectName" "ebsp-1")
+	(property "ProjectName" "6gend-mb")
 	(property "ProjectTitle" "Main board template")
 	(net 0 "")
 	(net 1 "GND")
